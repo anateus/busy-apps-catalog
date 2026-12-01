@@ -2,18 +2,22 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/anateus/busybar-linear.git
-    commit_sha: 72bf56c9262986cd25452d799977b9f757520881
+    commit_sha: 21d4935b8d6ec86fb76c2d09a664c01416099e2f
 category: productivity
 short_description: Browse your Linear issues by urgency, show active work on the bar, and mark tasks Done.
 description: |-
+  *Unofficial community app — not affiliated with or endorsed by Linear.*
+
   Browse your assigned Linear issues directly on the BUSY Bar in strict urgency order (Urgent, High, Medium, Low, No priority), display your active In Progress issue as a live ON IT status on the front display, and mark issues Done or paused with a single button press.
 
   If an assigned issue is already In Progress in Linear, the app automatically grabs it on startup and shows its code and scrolling title on the front LED matrix alongside full wrapped details on the back OLED. Higher-priority statuses such as ON CALL take over cleanly and restore your issue once the call ends.
 
+  Completing an issue on the bar, or closing it from Linear on another device, plays a checkmark-and-confetti Task Done celebration. Issues sync every minute by default (down to 30 seconds), and you can choose what START and PAUSE do in Linear: change workflow status, move the issue into or out of the current cycle, or only toggle the ON IT state on the bar (optionally mirrored to a Linear label).
+
   ## Controls
 
   - **Scroll Wheel**: step through your assigned issues from most urgent to least urgent, or pick options inside a confirmation menu.
-  - **Start / Pause**: open the action menu (DONE, PAUSE back to Todo, or BACK on active issues; START or BACK while browsing) and confirm selections.
+  - **Start / Pause**: open the action menu (DONE, PAUSE, or BACK on active issues; START or BACK while browsing). What START and PAUSE change in Linear is configurable under **Apps → Linear → Task Actions** and confirm selections.
   - **OK** (wheel click): confirm inside menus, or send a linear:// deep link to open the displayed issue on your linked Mac when an optional opener endpoint is configured.
   - **Hold OK**: refresh issues from Linear immediately.
   - **Back**: dismiss menus, return to your active ON IT screen, or exit the app.
@@ -28,7 +32,7 @@ description: |-
 
   - The bar talks directly to Linear's GraphQL API at https://api.linear.app/graphql using your Personal API key stored in the bar's settings; no third-party proxy or server is involved. See [Linear's Privacy Policy](https://linear.app/privacy).
   - If you configure the optional Opener URL, wheel clicks send only the issue deep link to the endpoint you specify.
-  - Linear is a trademark of Linear Orbit, Inc. This app is an independent community project and is not affiliated with or endorsed by Linear.
+  - Linear is a trademark of Linear Orbit, Inc. This app is an unofficial, independent community project and is not affiliated with or endorsed by Linear.
 changelog: Initial release of Linear for BUSY Bar (v0.1.0).
 screenshots:
   - docs/screenshots/front-active.png
