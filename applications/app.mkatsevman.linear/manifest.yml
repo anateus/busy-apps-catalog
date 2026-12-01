@@ -1,0 +1,39 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/anateus/busybar-linear.git
+    commit_sha: 72bf56c9262986cd25452d799977b9f757520881
+category: productivity
+short_description: Browse your Linear issues by urgency, show active work on the bar, and mark tasks Done.
+description: |-
+  Browse your assigned Linear issues directly on the BUSY Bar in strict urgency order (Urgent, High, Medium, Low, No priority), display your active In Progress issue as a live ON IT status on the front display, and mark issues Done or paused with a single button press.
+
+  If an assigned issue is already In Progress in Linear, the app automatically grabs it on startup and shows its code and scrolling title on the front LED matrix alongside full wrapped details on the back OLED. Higher-priority statuses such as ON CALL take over cleanly and restore your issue once the call ends.
+
+  ## Controls
+
+  - **Scroll Wheel**: step through your assigned issues from most urgent to least urgent, or pick options inside a confirmation menu.
+  - **Start / Pause**: open the action menu (DONE, PAUSE back to Todo, or BACK on active issues; START or BACK while browsing) and confirm selections.
+  - **OK** (wheel click): confirm inside menus, or send a linear:// deep link to open the displayed issue on your linked Mac when an optional opener endpoint is configured.
+  - **Hold OK**: refresh issues from Linear immediately.
+  - **Back**: dismiss menus, return to your active ON IT screen, or exit the app.
+
+  ## Setup
+
+  1. Create a Personal API key in Linear under **Settings → Security & access → Personal API keys**.
+  2. Open your BUSY Bar web interface (http://10.0.4.20 over USB or your bar's Wi-Fi address), go to **Apps → Linear**, and paste your API key (or type *demo* to try built-in sample issues without an account).
+  3. Optionally set up the zero-idle macOS launchd opener documented in the [project repository](https://github.com/anateus/busybar-linear) to open issues on your Mac with a wheel click.
+
+  ## Privacy and notes
+
+  - The bar talks directly to Linear's GraphQL API at https://api.linear.app/graphql using your Personal API key stored in the bar's settings; no third-party proxy or server is involved. See [Linear's Privacy Policy](https://linear.app/privacy).
+  - If you configure the optional Opener URL, wheel clicks send only the issue deep link to the endpoint you specify.
+  - Linear is a trademark of Linear Orbit, Inc. This app is an independent community project and is not affiliated with or endorsed by Linear.
+changelog: Initial release of Linear for BUSY Bar (v0.1.0).
+screenshots:
+  - docs/screenshots/front-active.png
+  - docs/screenshots/front-browse.png
+  - docs/screenshots/front-menu.png
+back_screenshots:
+  - docs/screenshots/back-active.png
+  - docs/screenshots/back-browse.png
