@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/anateus/busybar-linear.git
-    commit_sha: 0e2093ff0b49cb25ee636d0cfceff81f5c3f47b6
+    commit_sha: 980adc632cc0b40973f2b7dc4a4ac3878b0eddcf
 category: productivity
 short_description: Browse your Linear issues by urgency, show active work on the bar, and mark tasks Done.
 description: |-
